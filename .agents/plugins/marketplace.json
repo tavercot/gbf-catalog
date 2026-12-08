@@ -1,0 +1,20 @@
+{
+  "name": "gbf-catalog",
+  "interface": {
+    "displayName": "GBF Catalog"
+  },
+  "plugins": [
+    {
+      "name": "essentials",
+      "source": {
+        "source": "local",
+        "path": "./plugins/essentials"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Development"
+    }
+  ]
+}
