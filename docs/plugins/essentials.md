@@ -22,3 +22,5 @@ Essential skills and workflows for AI-assisted software engineering and producti
 ## Installation
 
 - [Codex](../installation/codex.md)
+- [Claude](../installation/claude.md)
+- [GitHub Copilot](docs/installation/copilot.md)

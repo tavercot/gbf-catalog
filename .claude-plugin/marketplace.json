@@ -1,0 +1,14 @@
+{
+  "name": "gbf-catalog",
+  "description": "Reusable AI agent plugins for software engineering and productivity",
+  "owner": {
+    "name": "tavercot"
+  },
+  "plugins": [
+    {
+      "name": "essentials",
+      "source": "./plugins/essentials",
+      "category": "Development"
+    }
+  ]
+}

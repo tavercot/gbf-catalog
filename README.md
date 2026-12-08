@@ -7,6 +7,8 @@ A modular catalog of reusable AI agent plugins, skills, and MCP integrations for
 Follow the installation guide for your preferred AI coding agent.
 
 - [Codex](docs/installation/codex.md)
+- [Claude](docs/installation/claude.md)
+- [GitHub Copilot](docs/installation/copilot.md)
 
 ## Available plugins
 
