@@ -28,6 +28,12 @@ MCP integrations are documented rather than packaged as plugins to allow users t
 
 See [AGENTS.md](AGENTS.md) for development guidelines.
 
+### Catalog releases
+
+Use [Conventional Commits](https://www.conventionalcommits.org/) on `main`. Use `fix:` for a patch, `feat:` for a minor bump, or `feat!:` for a major bump.
+
+Merge the generated release PR to **bump every plugin to the same catalog version**, even if only one plugin changed. Each release creates one Git tag.
+
 ## License
 
 See [LICENSE](LICENSE) for details.
