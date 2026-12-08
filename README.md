@@ -1,20 +1,28 @@
 # GBF Catalog
 
-A modular catalog of reusable AI agent plugins, skills, and MCP integrations for software engineering and productivity.
+A modular catalog of reusable AI agent plugins, skills, and MCP integration guides for software engineering and productivity.
 
 ## Getting started
 
 Follow the installation guide for your preferred AI coding agent.
 
 - [Codex](docs/installation/codex.md)
-- [Claude](docs/installation/claude.md)
+- [Claude Code](docs/installation/claude.md)
 - [GitHub Copilot](docs/installation/copilot.md)
 
 ## Available plugins
 
 | Plugin | Description |
 |---|---|
-| [essentials](docs/plugins/essentials.md) | Essential skills and workflows for software engineering and productivity. |
+| [essentials](docs/plugins/essentials.md) | Essential skills and workflows for AI-assisted software engineering and productivity. |
+
+## Integrations
+
+MCP integrations are documented rather than packaged as plugins to allow users to manage their own configuration, credentials, and permissions.
+
+| Integration | Description |
+|---|---|
+| [GitHub](docs/integrations/github.md) | Read-only access to GitHub repositories, source code, issues, and pull requests. |
 
 ## Contributing
 
